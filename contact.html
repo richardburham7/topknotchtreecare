@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Top Knotch Tree Care</title>
+<meta name="description" content="Call Top Knotch Tree Care 24/7 for a free estimate on tree removal, hazardous removals, trimming or gutter cleaning in Lexington, the Piedmont Triad and surrounding NC counties.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      Top Knotch Tree Care
+      <span>[Licensed &amp; Insured]</span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="tel:3364701040" class="call-btn">Call 336-470-1040</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-alt">
+  <div class="wrap">
+    <h1>Contact Us</h1>
+    <p>Free estimates. Call, email or send the form — whichever is easiest.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div>
+        <h2>Get a free estimate</h2>
+        <p class="lede">Tell us roughly what you need and where you are, and we'll get back to you to arrange a look.</p>
+
+        <!-- ==========================================================
+             TO MAKE THIS FORM ACTUALLY EMAIL YOU:
+             Formspree (free tier, easiest):
+               1. Sign up at formspree.io
+               2. Create a form, copy the endpoint URL it gives you
+               3. Replace the action="..." value below with that URL
+             Alternative: Web3Forms, or a Netlify form if you host there.
+             Until you do this, the button will not send anywhere.
+             ========================================================== -->
+        <form action="https://formspree.io/f/moewqybz" method="POST">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" required>
+
+          <label for="email">Email (optional)</label>
+          <input type="email" id="email" name="email">
+
+          <label for="address">Property address or town</label>
+          <input type="text" id="address" name="address">
+
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Tree removal</option>
+            <option>Trimming / pruning</option>
+            <option>Storm cleanup / emergency</option>
+            <option>Land or lot clearing</option>
+            <option>Brush hauling</option>
+            <option>Not sure — need advice</option>
+          </select>
+
+          <label for="message">Details</label>
+          <textarea id="message" name="message" placeholder="How many trees, how big, anywhere near a house or wires, and anything else useful."></textarea>
+
+          <button type="submit">Send message</button>
+          <p class="form-note">If it's an emergency — a tree on a structure or blocking a road — please call instead of using the form.</p>
+        </form>
+      </div>
+
+      <div>
+        <div class="contact-block">
+          <h3>Call or email</h3>
+          <p>
+            <strong>Phone:</strong> <a href="tel:3364701040">336-470-1040</a><br>
+            <strong>Email:</strong> <a href="mailto:richardburham7@gmail.com">richardburham7@gmail.com</a><br>
+            
+            <strong>Hours:</strong> Open 24/7 — call any hour for storm damage or an emergency.
+          </p>
+        </div>
+
+        <div class="contact-block" style="margin-top:22px;">
+          <h3>Service area</h3>
+          <p style="margin-bottom:0;">
+            Lexington &middot; Piedmont Triad &middot; Charlotte &middot; Mocksville<br>
+            Davie County &middot; Rowan County &middot; Cabarrus County<br>
+            <span style="display:inline-block;margin-top:8px;">Basically anywhere within about an hour's drive of Lexington. Not sure if we reach you? Just ask.</span>
+          </p>
+        </div>
+
+        <div class="map-ph" style="margin-top:22px;">
+          [MAP HERE — paste a Google Maps embed, or delete this box]
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Top Knotch Tree Care</h4>
+        <p>Tree removal, trimming, deadwooding, bush work and gutter cleaning for Lexington, the Piedmont Triad and surrounding counties. Open 24/7.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p>
+          <a href="index.html">Home</a><br>
+          <a href="about.html">About Us</a><br>
+          <a href="services.html">Services</a><br>
+          <a href="contact.html">Contact</a>
+        </p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>
+          Phone: <a href="tel:3364701040">336-470-1040</a><br>
+          Email: <a href="mailto:richardburham7@gmail.com">richardburham7@gmail.com</a><br>
+          Hours: Open 24/7
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="yr">2026</span> Top Knotch Tree Care. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
